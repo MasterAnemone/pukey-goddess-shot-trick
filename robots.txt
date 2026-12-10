@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://masteranemone.github.io/pukey-goddess-shot-trick/sitemap.xml
